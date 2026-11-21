@@ -1,4 +1,5 @@
 extends CharacterBody3D
+class_name Player
 
 
 const WALK_SPEED = 6.0
@@ -34,6 +35,7 @@ var wave_num: int = 0
 @onready var kills_label: Label = UIGuy.get_node("CanvasLayer/PlayerHud/KillsLabel")
 @onready var wave_label: Label = UIGuy.get_node("CanvasLayer/PlayerHud/WaveLabel")
 @onready var pause_menu: Control = UIGuy.get_node("CanvasLayer/PauseMenu")
+@onready var pcounter: Counter = $PlayerCounter
 
 
 
@@ -124,8 +126,8 @@ func add_kill() -> void:
 	var ksender := multiplayer.get_remote_sender_id()
 	if ksender != 0 and ksender != 1:
 		return
-	kills += 1
-	_update_kills_label()
+	pcounter._count_kill()
+	
 
 func _update_kills_label() -> void:
 	kills_label.text = "Kills %d" % kills

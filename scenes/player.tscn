@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://bbpu8iv14t1oa" path="res://extras/blick_copy.tscn" id="7_fulsm"]
 [ext_resource type="Script" uid="uid://bhreaj1xputgv" path="res://Scripts/game_scripts/health.gd" id="8_4r5pv"]
 [ext_resource type="AudioStream" uid="uid://c5fkfabpl0ee6" path="res://assets/universfield-gunshot-352466.mp3" id="9_60mlk"]
+[ext_resource type="Script" uid="uid://cxdrahi8bn07" path="res://Scripts/game_scripts/player/player_counter.gd" id="10_f1ej7"]
 [ext_resource type="AudioStream" uid="uid://bhgbu4c2dccy2" path="res://assets/freesound_community-empty-gun-shot-6209.mp3" id="10_i4ail"]
 [ext_resource type="AudioStream" uid="uid://cqxprp7vjdby4" path="res://assets/xpmonster-toy-gun-reloading-amp-shooting-419582.mp3" id="11_a38lo"]
 [ext_resource type="AudioStream" uid="uid://c2shicf0lge8" path="res://assets/ak_chamber.wav" id="12_4ni07"]
@@ -91,6 +92,11 @@ visible = false
 [node name="Health" type="Node" parent="." unique_id=1080429482]
 script = ExtResource("8_4r5pv")
 metadata/_custom_type_script = "uid://bhreaj1xputgv"
+
+[node name="PlayerCounter" type="Node" parent="." unique_id=69463779]
+script = ExtResource("10_f1ej7")
+
+[node name="PlayerState" type="Node" parent="." unique_id=479008161]
 
 [node name="ShotSound" type="AudioStreamPlayer" parent="." unique_id=1342502712]
 stream = ExtResource("9_60mlk")
