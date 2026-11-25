@@ -6,14 +6,14 @@ extends Control
 @onready var pickup_label: Label = $PickupLabel
 @onready var ammo_label: Label = $AmmoLabel
 @onready var health_bar: ProgressBar = $HealthBar
-@onready var pcounter: Counter = get_tree().get_first_node_in_group(&"maps").get_node("SpawnPoint/%d" % multiplayer.get_unique_id())
+@onready var pcounter: Counter = get_tree().current_scene.get_node_or_null("SpawnPoint/%d" % multiplayer.get_unique_id())
 
 var wave_num: int = 0
 
 
 
 func _ready() -> void:
-	print("pcounter")
+	
 	var spawner := get_tree().get_first_node_in_group("spawner")
 	if spawner:
 		spawner.wave_started.connect(_on_wave_started)
@@ -49,5 +49,6 @@ func _set_healthbar(ahora: int, maximum: int) -> void:
 	health_bar.value = ahora
 
 #kill count ui
-#func update_kill_counter() -> void:
-	#kills_label.text = "Kills: %d" % counter._get_kills()
+func _on_kill_counted(current_kills) -> void:
+	kills_label.text = "Kills %d" % current_kills
+	print(current_kills)

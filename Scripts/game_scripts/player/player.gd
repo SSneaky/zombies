@@ -51,7 +51,9 @@ func _ready() -> void:
 	gun._set_weapon(0)
 	if is_multiplayer_authority():
 		gun._refresh_hud()
-	_update_kills_label()
+		var hud := ui_manager.get_node("CanvasLayer/PlayerHud")
+		pcounter.kill_counted.connect(hud._on_kill_counted)
+		hud._on_kill_counted(pcounter.kills)
 	var spawner := get_tree().get_first_node_in_group("spawner")
 	if spawner:
 		spawner.wave_started.connect(_on_wave_started)
@@ -127,10 +129,6 @@ func add_kill() -> void:
 	if ksender != 0 and ksender != 1:
 		return
 	pcounter._count_kill()
-	
-
-func _update_kills_label() -> void:
-	kills_label.text = "Kills %d" % kills
 
 func _physics_process(delta: float) -> void:
 	if not is_multiplayer_authority():

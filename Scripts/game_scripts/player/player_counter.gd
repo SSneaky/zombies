@@ -12,7 +12,7 @@ func _ready() -> void:
 	pass # Replace with function body.
 
 func _count_kill() -> void:
-	kills =+ 1
+	kills += 1
 	kill_counted.emit(kills)
 
 func _get_kills() -> int:
