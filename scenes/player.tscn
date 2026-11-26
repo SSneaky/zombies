@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://cxdrahi8bn07" path="res://Scripts/game_scripts/player/player_counter.gd" id="10_f1ej7"]
 [ext_resource type="AudioStream" uid="uid://bhgbu4c2dccy2" path="res://assets/freesound_community-empty-gun-shot-6209.mp3" id="10_i4ail"]
 [ext_resource type="AudioStream" uid="uid://cqxprp7vjdby4" path="res://assets/xpmonster-toy-gun-reloading-amp-shooting-419582.mp3" id="11_a38lo"]
+[ext_resource type="Script" uid="uid://cdwo7rg15b2xi" path="res://scenes/player_state.gd" id="11_oprun"]
 [ext_resource type="AudioStream" uid="uid://c2shicf0lge8" path="res://assets/ak_chamber.wav" id="12_4ni07"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_4xowi"]
@@ -97,6 +98,7 @@ metadata/_custom_type_script = "uid://bhreaj1xputgv"
 script = ExtResource("10_f1ej7")
 
 [node name="PlayerState" type="Node" parent="." unique_id=1417512178]
+script = ExtResource("11_oprun")
 
 [node name="ShotSound" type="AudioStreamPlayer3D" parent="." unique_id=1293265470]
 stream = ExtResource("9_60mlk")
