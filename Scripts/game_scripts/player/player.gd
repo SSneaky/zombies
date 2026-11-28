@@ -23,21 +23,19 @@ var last_pos: Vector3
 var kills: int = 0
 var wave_num: int = 0
 
-
-@onready var gun: Node3D = $neck/Gun
 @onready var neck: Node3D = $neck
-@onready var health: Health = $Health
-@onready var health_bar: ProgressBar = UIGuy.get_node("CanvasLayer/PlayerHud/HealthBar")
+@onready var gun: Node3D = $neck/Gun
 @onready var spring_arm: SpringArm3D = $neck/SpringArm3D
 @onready var camera: Camera3D = $neck/SpringArm3D/POV
 @onready var body_mesh: MeshInstance3D = $MeshInstance3D
+@onready var health: Health = $Health
+@onready var pcounter: Counter = $PlayerCounter
+@onready var pstate: PlayerState = $PlayerState
 @onready var ui_manager: UIManager = UIGuy
+@onready var health_bar: ProgressBar = UIGuy.get_node("CanvasLayer/PlayerHud/HealthBar")
 @onready var kills_label: Label = UIGuy.get_node("CanvasLayer/PlayerHud/KillsLabel")
 @onready var wave_label: Label = UIGuy.get_node("CanvasLayer/PlayerHud/WaveLabel")
 @onready var pause_menu: Control = UIGuy.get_node("CanvasLayer/PauseMenu")
-@onready var pcounter: Counter = $PlayerCounter
-
-
 
 
 
@@ -84,6 +82,7 @@ func take_hit(amount: int) -> void:
 		return
 	if is_multiplayer_authority():
 		health.take_damage(amount)
+		pstate.enter_combat()
 
 func _on_died() -> void:
 	ui_manager.get_node("CanvasLayer/GameOverScreen/CenterContainer/VBoxContainer/FinalKillsLabel").text = "Kills: %d" % kills

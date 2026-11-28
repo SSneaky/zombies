@@ -20,7 +20,7 @@ var fire_cooldown_left: float = 0.0
 @onready var ammo_label: Label = UIGuy.get_node("CanvasLayer/PlayerHud/AmmoLabel")
 @onready var pickup_label: Label = UIGuy.get_node("CanvasLayer/PlayerHud/PickupLabel")
 @onready var crosshair: Control = UIGuy.get_node("CanvasLayer/PlayerHud/Crosshair")
-
+@onready var pstate: PlayerState = $"../../PlayerState"
 
 
 func _ready() -> void:
@@ -74,6 +74,7 @@ func _refresh_hud() -> void:
 	_update_ammo_label()
 
 func _shoot() -> void:
+	pstate.enter_combat()
 	ammo[current_index] -= 1
 	fire_cooldown_left = current.fire_cooldown
 	_update_ammo_label()

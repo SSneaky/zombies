@@ -7,7 +7,6 @@ enum State { COMBAT, MOVING, IDLE, HEALING }
 
 @export var combat_cooldown: float = 5.0   # seconds after damage/shooting
 @export var idle_delay: float = 2.0        # seconds standing still before regen
-@export var heal_per_second: float = 5.0
 
 var state: State = State.IDLE
 var _since_combat: float = 999.0
@@ -49,4 +48,4 @@ func _physics_process(delta: float) -> void:
 		health._regen(delta)
 
 func _on_state_changed(old, state) -> void:
-	debug_label.text = "Player State:%s"% state
+	debug_label.text = "Player State: %s"% state
