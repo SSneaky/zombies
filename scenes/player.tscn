@@ -92,6 +92,8 @@ visible = false
 
 [node name="Health" type="Node" parent="." unique_id=1080429482]
 script = ExtResource("8_4r5pv")
+_heal_buffer = 10.0
+heal_per_second = 100.0
 metadata/_custom_type_script = "uid://bhreaj1xputgv"
 
 [node name="PlayerCounter" type="Node" parent="." unique_id=452994634]
