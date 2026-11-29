@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cl5y7buq1g7yu"]
 
 [ext_resource type="PackedScene" uid="uid://6fj4tjdfx0yl" path="res://scenes/button_3d.tscn" id="3_5t4e2"]
+[ext_resource type="Script" uid="uid://bfn83scrqyfat" path="res://Scripts/game_scripts/pickups/pickup_spawner.gd" id="4_xvgsr"]
 [ext_resource type="Script" uid="uid://mrit4d7kccj7" path="res://Scripts/game_scripts/zombie_scripts/zombie_spawner.gd" id="10_2u1at"]
 [ext_resource type="PackedScene" uid="uid://b5hagdvhitign" path="res://scenes/opp.tscn" id="14_6l3rs"]
 
@@ -394,3 +395,15 @@ size = Vector3(3.3795166, 0.34277344, 1)
 
 [node name="Button3D" parent="CSGBox3D" unique_id=734791871 instance=ExtResource("3_5t4e2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79205894, 0.096184395, 0.057793316)
+
+[node name="DamageButton" parent="CSGBox3D" unique_id=260336072 instance=ExtResource("3_5t4e2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021921158, 0.096184395, 0.057793316)
+message = "ouch"
+uses = 9999
+
+[node name="Pickups" type="Node3D" parent="." unique_id=1781242104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0191898, -0.9519602, -1.4252374)
+
+[node name="PickupSpawner" type="MultiplayerSpawner" parent="Pickups" unique_id=1601659801 groups=["pickup_spawner"]]
+spawn_path = NodePath("..")
+script = ExtResource("4_xvgsr")

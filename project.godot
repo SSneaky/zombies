@@ -40,6 +40,7 @@ player=""
 MPspawner=""
 opps=""
 maps=""
+pickup_spawner=""
 
 [input]
 

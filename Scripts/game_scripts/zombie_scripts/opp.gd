@@ -90,9 +90,9 @@ func _on_died() -> void:
 	if killer:
 		killer.add_kill.rpc_id(last_attacker)
 	if not drops.is_empty() and randf() < drop_chance:
-		#var world := get_parent() as Node3D
-		var drop: Node3D = drops.pick_random().instantiate()
-		get_tree().current_scene.add_child(drop)
+		var ps := get_tree().get_first_node_in_group(&"pickup_spawner")
+		if ps:
+			ps.spawn_pickup(drops.pick_random().resource_path, global_position + Vector3.UP * 0.5)
 	
 	_fx_died.rpc()
 
