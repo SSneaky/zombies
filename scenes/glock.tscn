@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cipy2du8mqun0"]
+
+[ext_resource type="PackedScene" uid="uid://c8wha2v18gqda" path="res://assets/blick/glock.glb" id="1_iy1he"]
+[ext_resource type="Texture2D" uid="uid://5w7ghah48yih" path="res://assets/blick/glock_Untitled.png" id="2_bwknr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bwknr"]
+albedo_texture = ExtResource("2_bwknr")
+metallic = 0.2
+roughness = 0.67
+
+[node name="glock2" unique_id=147795191 instance=ExtResource("1_iy1he")]
+
+[node name="glock" parent="." index="0" unique_id=684269496]
+transform = Transform3D(-8.742278e-09, 0.2, -8.742278e-09, 0, -8.742278e-09, -0.2, -0.2, -8.742278e-09, 3.821371e-16, -1.543466e-07, -0.22303362, -0.5656463)
+surface_material_override/0 = SubResource("StandardMaterial3D_bwknr")
+
+[node name="Marker3D" type="Marker3D" parent="." index="1" unique_id=1632506108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2763828, -2.4010031)

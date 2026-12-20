@@ -49,5 +49,5 @@ func _physics_process(delta: float) -> void:
 		var scale := 1.0 if state == State.HEALING else moving_regen
 		health._regen(delta * scale)
 
-func _on_state_changed(old, state) -> void:
-	debug_label.text = "Player State: %s"% state
+func _on_state_changed(old, new) -> void:
+	debug_label.text = "Player State: %s"% new
