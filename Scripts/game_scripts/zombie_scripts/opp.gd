@@ -59,8 +59,15 @@ func _nearest_player() -> Node3D:
 func hit(amount: int, attacker_id: int) -> void:
 	if not multiplayer.is_server():
 		return
+	var points = amount
+	if health.current_health - amount == 0:
+		points = points * 2
 	last_attacker = attacker_id
+	var attacker := get_tree().current_scene.get_node_or_null("SpawnPoint/%d" % last_attacker)
+	if attacker:
+		attacker.count_point(points)
 	health.take_damage(amount)
+
 
 @rpc("authority", "call_local", "unreliable")
 func _fx_attack() -> void:

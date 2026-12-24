@@ -7,6 +7,8 @@ extends Control
 @onready var ammo_label: Label = $AmmoLabel
 @onready var health_bar: ProgressBar = $HealthBar
 @onready var pcounter: Counter = get_tree().current_scene.get_node_or_null("SpawnPoint/%d" % multiplayer.get_unique_id())
+@onready var points_label: Label = $PointsLabel
+@onready var points_diff_label: Label = $PointsDiffLabel
 
 var wave_num: int = 0
 
@@ -51,4 +53,10 @@ func _set_healthbar(ahora: int, maximum: int) -> void:
 #kill count ui
 func _on_kill_counted(current_kills) -> void:
 	kills_label.text = "Kills %d" % current_kills
-	print(current_kills)
+	#print("Kills: ", current_kills)
+
+func _on_point_counted(total, diff) -> void:
+	points_label.text = "Points %d" % total
+	points_diff_label.text = "%d" % diff
+	points_diff_label.modulate.a = 1.0
+	create_tween().tween_property(points_diff_label, "modulate:a", 0.0, 1.5).set_delay(0.1)

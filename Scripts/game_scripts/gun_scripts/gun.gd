@@ -49,6 +49,7 @@ func _equip(index: int) -> void:
 	_set_weapon(index)
 	_equip_remote.rpc(index)
 	_refresh_hud()
+	print("current gun %s" % index)
 
 @rpc("authority", "call_remote", "reliable")
 func _equip_remote(index: int) -> void:

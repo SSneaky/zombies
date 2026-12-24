@@ -8,11 +8,36 @@ albedo_texture = ExtResource("2_bwknr")
 metallic = 0.2
 roughness = 0.67
 
+[sub_resource type="BoxMesh" id="BoxMesh_bwknr"]
+size = Vector3(0.01, 0.01, 8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n3x3b"]
+transparency = 1
+emission_enabled = true
+emission = Color(0.7155432, 1, 0.6898725, 1)
+emission_energy_multiplier = 11.61
+
 [node name="glock2" unique_id=147795191 instance=ExtResource("1_iy1he")]
 
 [node name="glock" parent="." index="0" unique_id=684269496]
 transform = Transform3D(-8.742278e-09, 0.2, -8.742278e-09, 0, -8.742278e-09, -0.2, -0.2, -8.742278e-09, 3.821371e-16, -1.543466e-07, -0.22303362, -0.5656463)
 surface_material_override/0 = SubResource("StandardMaterial3D_bwknr")
+
+[node name="GunLaser" type="Node3D" parent="glock" index="0" unique_id=721696968]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.144, -1.3328172e-15, -0.49386367)
+
+[node name="Beam" type="MeshInstance3D" parent="glock/GunLaser" index="0" unique_id=669643484]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 7.1054274e-14, 7.1054274e-14, 20.229248)
+mesh = SubResource("BoxMesh_bwknr")
+surface_material_override/0 = SubResource("StandardMaterial3D_n3x3b")
+
+[node name="FlashLight" type="SpotLight3D" parent="glock/GunLaser" index="1" unique_id=412915003]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.25415722, -0.262, 0.09287191)
+light_energy = 3.215
+light_size = 0.566
+shadow_enabled = true
+spot_range = 32.463097
+spot_angle = 35.246826
 
 [node name="Marker3D" type="Marker3D" parent="." index="1" unique_id=1632506108]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2763828, -2.4010031)

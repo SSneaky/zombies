@@ -51,7 +51,8 @@ func _ready() -> void:
 		gun._refresh_hud()
 		var hud := ui_manager.get_node("CanvasLayer/PlayerHud")
 		pcounter.kill_counted.connect(hud._on_kill_counted)
-		hud._on_kill_counted(pcounter.kills)
+		pcounter.points_earned.connect(hud._on_point_counted)
+		#hud._on_kill_counted(pcounter.kills)
 	var spawner := get_tree().get_first_node_in_group("spawner")
 	if spawner:
 		spawner.wave_started.connect(_on_wave_started)
@@ -100,7 +101,7 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed('weapon_next'):
 		gun._equip((current_index + 1) % gun.weapons.size())
 	if event.is_action_pressed("weapon_prev"):
-		gun._equip((current_index - 1 + gun.weapons.size()) % gun.weapons.size())
+		gun._equip((current_index - 1) % gun.weapons.size())
 	for i in gun.weapons.size():
 		var action := "weapon_%d" % (i+1)
 		if InputMap.has_action(action) and event.is_action_pressed(action):
@@ -128,6 +129,13 @@ func add_kill() -> void:
 	if ksender != 0 and ksender != 1:
 		return
 	pcounter._count_kill()
+
+@rpc("any_peer", "call_local", "reliable")
+func count_point(diff) -> void:
+	var ksender := multiplayer.get_remote_sender_id()
+	if ksender != 0 and ksender != 1:
+		return
+	pcounter._count_points(diff)
 
 func _physics_process(delta: float) -> void:
 	if not is_multiplayer_authority():
