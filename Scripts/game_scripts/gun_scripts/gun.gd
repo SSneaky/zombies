@@ -124,6 +124,9 @@ func add_ammo(ammo_type: String, amount: int) -> bool:
 	_update_ammo_label()
 	return true
 
+func ammo_full(ammo_type: String) -> bool:
+	return reserve.get(ammo_type, 0) >= _max_reserve_for(ammo_type)
+
 func _max_reserve_for(ammo_type: String) -> int:
 	var most := 0
 	for w in weapons:

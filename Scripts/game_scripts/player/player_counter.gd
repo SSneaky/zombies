@@ -18,3 +18,12 @@ func _count_points(new_points) -> void:
 	points = points + new_points
 	points_earned.emit(points, new_points)
 	print("+%s, total: "% new_points, points)
+
+func can_afford(cost: int) -> bool:
+	return points >= cost
+
+func spend(cost: int) -> bool:
+	if points < cost:
+		return false
+	_count_points(-cost)
+	return true

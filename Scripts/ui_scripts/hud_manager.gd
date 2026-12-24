@@ -57,6 +57,6 @@ func _on_kill_counted(current_kills) -> void:
 
 func _on_point_counted(total, diff) -> void:
 	points_label.text = "Points %d" % total
-	points_diff_label.text = "%d" % diff
+	points_diff_label.text = "%+d" % diff
 	points_diff_label.modulate.a = 1.0
-	create_tween().tween_property(points_diff_label, "modulate:a", 0.0, 1.5).set_delay(0.1)
+	create_tween().tween_property(points_diff_label, "modulate:a", 0.0, 1.5).set_delay(0.5)
