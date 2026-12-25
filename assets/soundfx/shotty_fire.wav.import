@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://rggbl415enge"
-path="res://.godot/imported/shotty_fire.wav-5338f47efbbd79901453458aa37f5909.sample"
+path="res://.godot/imported/shotty_fire.wav-c59ceb8618afd27ac2b0c4b884485d58.sample"
 
 [deps]
 
-source_file="res://assets/shotty_fire.wav"
-dest_files=["res://.godot/imported/shotty_fire.wav-5338f47efbbd79901453458aa37f5909.sample"]
+source_file="res://assets/soundfx/shotty_fire.wav"
+dest_files=["res://.godot/imported/shotty_fire.wav-c59ceb8618afd27ac2b0c4b884485d58.sample"]
 
 [params]
 

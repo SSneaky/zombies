@@ -1,7 +1,11 @@
 class_name WeaponData
 extends Resource
 
+enum WeaponType { RANGED, MELEE }
+
+@export var type: WeaponType = WeaponType.RANGED
 @export var weapon_name: String = 'Blick'
+@export var price: int = 500
 @export var damage: int = 25
 @export var fire_cooldown: float = 0.25
 @export var automatic: bool = false
@@ -18,13 +22,3 @@ extends Resource
 @export var shot_sound: AudioStream
 @export var reload_sound: AudioStream
 @export var empty_sound: AudioStream 
-
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	pass

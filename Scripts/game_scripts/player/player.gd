@@ -13,11 +13,6 @@ const MOUSE_SENS:float = 0.01
 @export var third_person_shoulder: float = 0.7
 @export var third_person_height: float = 0.4
 
-var current_index: int = 0
-var current: WeaponData
-var ammo: Array[int] = []
-var reserve: Dictionary = {}
-var reloading: bool = false
 var fire_cooldown_left: float = 0.0
 var last_pos: Vector3
 var kills: int = 0
@@ -46,7 +41,6 @@ func _ready() -> void:
 	camera.current = is_multiplayer_authority()
 	spring_arm.add_excluded_object(get_rid())
 	body_mesh.visible = not is_multiplayer_authority()
-	gun._set_weapon(0)
 	if is_multiplayer_authority():
 		gun._refresh_hud()
 		var hud := ui_manager.get_node("CanvasLayer/PlayerHud")
@@ -99,9 +93,9 @@ func _input(event: InputEvent) -> void:
 		neck.rotate_x(-(mouse_motion.y * MOUSE_SENS))
 		neck.rotation.x = deg_to_rad(clamp(rad_to_deg(neck.rotation.x), -90, 90))
 	if event.is_action_pressed('weapon_next'):
-		gun._equip((current_index + 1) % gun.weapons.size())
+		gun._equip_next()
 	if event.is_action_pressed("weapon_prev"):
-		gun._equip((current_index - 1) % gun.weapons.size())
+		gun._equip_prev()
 	for i in gun.weapons.size():
 		var action := "weapon_%d" % (i+1)
 		if InputMap.has_action(action) and event.is_action_pressed(action):

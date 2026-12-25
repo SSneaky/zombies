@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cipy2du8mqun0"]
 
-[ext_resource type="PackedScene" uid="uid://c8wha2v18gqda" path="res://assets/blick/glock.glb" id="1_iy1he"]
-[ext_resource type="Texture2D" uid="uid://5w7ghah48yih" path="res://assets/blick/glock_Untitled.png" id="2_bwknr"]
+[ext_resource type="PackedScene" uid="uid://c8wha2v18gqda" path="res://scenes/glock.glb" id="1_iy1he"]
+[ext_resource type="Texture2D" uid="uid://5w7ghah48yih" path="res://assets/weapon_assets/textures/glock_Untitled.png" id="2_bwknr"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bwknr"]
 albedo_texture = ExtResource("2_bwknr")

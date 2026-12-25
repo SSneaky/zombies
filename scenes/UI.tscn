@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://4ya3j5x8npup"]
 
-[ext_resource type="Script" uid="uid://bgmgu3isdmkey" path="res://Scripts/ui_scripts/ui.gd" id="1_3wlde"]
-[ext_resource type="Script" uid="uid://blf7ckkdggd6g" path="res://Scripts/ui_scripts/crosshair.gd" id="1_5en4g"]
-[ext_resource type="Script" uid="uid://du6e2t7d22rg3" path="res://Scripts/ui_scripts/pause_menu.gd" id="1_dj8aq"]
-[ext_resource type="Script" uid="uid://ccivwp0gdilgc" path="res://Scripts/ui_scripts/hud_manager.gd" id="2_24e4x"]
-[ext_resource type="Script" uid="uid://biqxcggslxlow" path="res://Scripts/ui_scripts/game_over_screen.gd" id="3_ua6yw"]
-[ext_resource type="Script" uid="uid://btfhqw1won4wh" path="res://Scripts/ui_scripts/start_menu.gd" id="4_ua6yw"]
-[ext_resource type="Script" uid="uid://cfqtl1ec3tu5a" path="res://Scripts/ui_scripts/map_select.gd" id="5_75u2n"]
-[ext_resource type="Script" uid="uid://c62dpcyqpy3ms" path="res://scenes/options_menu.gd" id="7_xpksx"]
+[ext_resource type="Script" uid="uid://bgmgu3isdmkey" path="res://scripts/ui_scripts/ui.gd" id="1_3wlde"]
+[ext_resource type="Script" uid="uid://blf7ckkdggd6g" path="res://scripts/ui_scripts/crosshair.gd" id="1_5en4g"]
+[ext_resource type="Script" uid="uid://du6e2t7d22rg3" path="res://scripts/ui_scripts/menu_scripts/pause_menu.gd" id="1_dj8aq"]
+[ext_resource type="Script" uid="uid://ccivwp0gdilgc" path="res://scripts/ui_scripts/hud_manager.gd" id="2_24e4x"]
+[ext_resource type="Script" uid="uid://biqxcggslxlow" path="res://scripts/ui_scripts/menu_scripts/game_over_screen.gd" id="3_ua6yw"]
+[ext_resource type="Script" uid="uid://btfhqw1won4wh" path="res://scripts/ui_scripts/menu_scripts/start_menu.gd" id="4_ua6yw"]
+[ext_resource type="Script" uid="uid://cfqtl1ec3tu5a" path="res://scripts/ui_scripts/menu_scripts/map_select.gd" id="5_75u2n"]
+[ext_resource type="Script" uid="uid://c62dpcyqpy3ms" path="res://scripts/ui_scripts/menu_scripts/options_menu.gd" id="7_xpksx"]
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_74n7r"]
 color = Color(1, 1, 1, 1)

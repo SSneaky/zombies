@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://b5hagdvhitign"]
 
-[ext_resource type="Script" uid="uid://vry8xc5pw8yv" path="res://Scripts/game_scripts/zombie_scripts/opp.gd" id="1_8182q"]
+[ext_resource type="Script" uid="uid://vry8xc5pw8yv" path="res://scripts/game_scripts/zombie_scripts/opp.gd" id="1_8182q"]
 [ext_resource type="PackedScene" uid="uid://dx42k175idhk5" path="res://scenes/random_pickup.tscn" id="2_2h8y8"]
-[ext_resource type="Script" uid="uid://bhreaj1xputgv" path="res://Scripts/game_scripts/health.gd" id="2_h02yy"]
-[ext_resource type="AudioStream" uid="uid://dhm2dwkbkqwym" path="res://assets/Minecraft zombie sound effect.wav" id="3_ng1nb"]
-[ext_resource type="AudioStream" uid="uid://bc7p6c6til31t" path="res://assets/Zombie Death (Minecraft) - Sound Effect HD - Part_1.wav" id="4_dnsgf"]
-[ext_resource type="AudioStream" uid="uid://clmswki3ku2f2" path="res://assets/The Office- Michael Scott  No God No - Part_1.wav" id="5_ng1nb"]
-[ext_resource type="AudioStream" uid="uid://f7l0jydfdarl" path="res://assets/freesound_community-zombie-bite-96528.mp3" id="5_p52jf"]
+[ext_resource type="Script" uid="uid://bhreaj1xputgv" path="res://scripts/game_scripts/health.gd" id="2_h02yy"]
+[ext_resource type="AudioStream" uid="uid://dhm2dwkbkqwym" path="res://assets/soundfx/Minecraft zombie sound effect.wav" id="3_ng1nb"]
+[ext_resource type="AudioStream" uid="uid://bc7p6c6til31t" path="res://assets/soundfx/Zombie Death (Minecraft) - Sound Effect HD - Part_1.wav" id="4_dnsgf"]
+[ext_resource type="AudioStream" uid="uid://clmswki3ku2f2" path="res://assets/soundfx/The Office- Michael Scott  No God No - Part_1.wav" id="5_ng1nb"]
+[ext_resource type="AudioStream" uid="uid://f7l0jydfdarl" path="res://assets/soundfx/freesound_community-zombie-bite-96528.mp3" id="5_p52jf"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_a0tk4"]
 

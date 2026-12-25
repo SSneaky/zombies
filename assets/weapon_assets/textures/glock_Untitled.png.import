@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvvnj3gc0nmsu"
-path.s3tc="res://.godot/imported/blick_hands-psx-texture2.png-bb60110eabc1a52a0ff3a846583204dc.s3tc.ctex"
+uid="uid://c15ph13orbthv"
+path.s3tc="res://.godot/imported/glock_Untitled.png-936d438d38dd2e2073733ff5d2ee8e92.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "e0f48f11001babf082dcded07192d393"
+"md5": "ca0b3d1925d9efc3fdc68fcd1787cc02"
 }
 
 [deps]
 
-source_file="res://scenes/blick_hands-psx-texture2.png"
-dest_files=["res://.godot/imported/blick_hands-psx-texture2.png-bb60110eabc1a52a0ff3a846583204dc.s3tc.ctex"]
+source_file="res://assets/weapon_assets/textures/glock_Untitled.png"
+dest_files=["res://.godot/imported/glock_Untitled.png-936d438d38dd2e2073733ff5d2ee8e92.s3tc.ctex"]
 
 [params]
 

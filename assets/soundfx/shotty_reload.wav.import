@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dbsjt0a2ncq4x"
-path="res://.godot/imported/shotty_reload.wav-daef846fb6fbe797f3cbde6fdfbf88ce.sample"
+path="res://.godot/imported/shotty_reload.wav-f448c144a0fd51486668ce2ca8a06f32.sample"
 
 [deps]
 
-source_file="res://assets/shotty_reload.wav"
-dest_files=["res://.godot/imported/shotty_reload.wav-daef846fb6fbe797f3cbde6fdfbf88ce.sample"]
+source_file="res://assets/soundfx/shotty_reload.wav"
+dest_files=["res://.godot/imported/shotty_reload.wav-f448c144a0fd51486668ce2ca8a06f32.sample"]
 
 [params]
 

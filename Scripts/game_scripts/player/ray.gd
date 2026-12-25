@@ -19,3 +19,5 @@ func _process(delta: float) -> void:
 			hud._push_prompt(collider.get_prompt())
 			if Input.is_action_just_pressed(collider.action_needed):
 				collider.interact(owner as Player)
+		else:
+			hud._clear_prompt()
