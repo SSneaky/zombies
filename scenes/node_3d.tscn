@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://6fj4tjdfx0yl" path="res://scenes/button_3d.tscn" id="3_5t4e2"]
 [ext_resource type="Script" uid="uid://bfn83scrqyfat" path="res://Scripts/game_scripts/pickups/pickup_spawner.gd" id="4_xvgsr"]
 [ext_resource type="PackedScene" uid="uid://cocoxynimj2ag" path="res://assets/mall/mall.glb" id="5_oqwcg"]
+[ext_resource type="PackedScene" uid="uid://le1lc6sqwk6a" path="res://scenes/ammo_vendor.tscn" id="6_a6664"]
+[ext_resource type="Script" uid="uid://d2xfkn1ijfwex" path="res://scenes/ammo_vendor.gd" id="7_10v3s"]
 [ext_resource type="Script" uid="uid://mrit4d7kccj7" path="res://Scripts/game_scripts/zombie_scripts/zombie_spawner.gd" id="10_2u1at"]
 [ext_resource type="PackedScene" uid="uid://b5hagdvhitign" path="res://scenes/opp.tscn" id="14_6l3rs"]
 
@@ -410,6 +412,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79205894, 0.096184395, 0.05
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021921158, 0.096184395, 0.057793316)
 message = "ouch"
 uses = 9999
+cost = 250
 
 [node name="Pickups" type="Node3D" parent="." unique_id=1781242104]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0191898, -0.9519602, -1.4252374)
@@ -417,3 +420,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0191898, -0.9519602, -1.425
 [node name="PickupSpawner" type="MultiplayerSpawner" parent="Pickups" unique_id=1601659801 groups=["pickup_spawner"]]
 spawn_path = NodePath("..")
 script = ExtResource("4_xvgsr")
+
+[node name="AmmoVendor" parent="." unique_id=712283231 instance=ExtResource("6_a6664")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.085776, 0, -37.76482)
+script = ExtResource("7_10v3s")
+ammo_type = ""
+amount = 500
+message = "Refil Ammo"
+uses = 0
+cost = 500
+is_toggled = false
