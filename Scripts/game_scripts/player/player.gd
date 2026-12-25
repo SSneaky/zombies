@@ -93,10 +93,10 @@ func _input(event: InputEvent) -> void:
 		neck.rotate_x(-(mouse_motion.y * MOUSE_SENS))
 		neck.rotation.x = deg_to_rad(clamp(rad_to_deg(neck.rotation.x), -90, 90))
 	if event.is_action_pressed('weapon_next'):
-		gun._equip_next()
+		gun.equip_next()
 	if event.is_action_pressed("weapon_prev"):
-		gun._equip_prev()
-	for i in gun.weapons.size():
+		gun.equip_prev()
+	for i in gun.loadout.size():
 		var action := "weapon_%d" % (i+1)
 		if InputMap.has_action(action) and event.is_action_pressed(action):
 			gun._equip(i)

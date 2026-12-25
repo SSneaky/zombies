@@ -22,3 +22,6 @@ enum WeaponType { RANGED, MELEE }
 @export var shot_sound: AudioStream
 @export var reload_sound: AudioStream
 @export var empty_sound: AudioStream 
+
+var id: StringName:
+	get: return StringName(resource_path.get_file().get_basename())

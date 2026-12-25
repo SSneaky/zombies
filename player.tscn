@@ -73,7 +73,7 @@ current = true
 [node name="Gun" type="Node3D" parent="neck" unique_id=829363264]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6412536, -0.38358498, -0.47133014)
 script = ExtResource("3_op7ga")
-starting_weapons = Array[ExtResource("4_q13i1")]([null, ExtResource("5_pylmc"), ExtResource("6_pbfsw"), ExtResource("7_5tmop")])
+starting_weapons = Array[ExtResource("4_q13i1")]([ExtResource("5_pylmc"), ExtResource("6_pbfsw"), ExtResource("7_5tmop")])
 
 [node name="ModelSlot" type="Node3D" parent="neck/Gun" unique_id=1318509972]
 
