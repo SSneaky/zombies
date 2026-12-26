@@ -7,7 +7,7 @@ func _ready() -> void:
 	if weapon == null:
 		return
 	if cost == 0:
-		cost == weapon.price
+		cost = weapon.price
 	if message == "Press me":
 		message = "Buy " + weapon.weapon_name
 

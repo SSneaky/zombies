@@ -4,7 +4,8 @@
 [ext_resource type="Script" uid="uid://bfn83scrqyfat" path="res://scripts/game_scripts/pickups/pickup_spawner.gd" id="4_xvgsr"]
 [ext_resource type="PackedScene" uid="uid://cocoxynimj2ag" path="res://assets/mall/mall.glb" id="5_oqwcg"]
 [ext_resource type="PackedScene" uid="uid://le1lc6sqwk6a" path="res://scenes/ammo_vendor.tscn" id="6_a6664"]
-[ext_resource type="Script" uid="uid://d2xfkn1ijfwex" path="res://scripts/interative_thangs/ammo_vendor.gd" id="7_10v3s"]
+[ext_resource type="PackedScene" uid="uid://bybrxsoag1nl1" path="res://scenes/weapon_vendor.tscn" id="7_cptob"]
+[ext_resource type="Resource" uid="uid://deuyjmbmfrh4l" path="res://assets/weapon_assets/gun_resources/shotty.tres" id="8_b2yaj"]
 [ext_resource type="Script" uid="uid://mrit4d7kccj7" path="res://scripts/game_scripts/zombie_scripts/zombie_spawner.gd" id="10_2u1at"]
 [ext_resource type="PackedScene" uid="uid://b5hagdvhitign" path="res://scenes/opp.tscn" id="14_6l3rs"]
 
@@ -397,7 +398,7 @@ size = Vector3(38.81134, 53.985, 1)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.175337, 1.7013752, -46.34893)
 
 [node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=1273514882 groups=["MPspawner"]]
-_spawnable_scenes = PackedStringArray("uid://brfankd6hskx1")
+_spawnable_scenes = PackedStringArray("uid://vflw4vfnr5gy")
 spawn_path = NodePath("../SpawnPoint")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=641179760]
@@ -423,10 +424,12 @@ script = ExtResource("4_xvgsr")
 
 [node name="AmmoVendor" parent="." unique_id=712283231 instance=ExtResource("6_a6664")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.085776, 0, -37.76482)
-script = ExtResource("7_10v3s")
-ammo_type = ""
 amount = 500
 message = "Refil Ammo"
-uses = 0
 cost = 500
-is_toggled = false
+
+[node name="WeaponVendor" parent="." unique_id=743785466 instance=ExtResource("7_cptob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.327407, 0.09982695, -39.14813)
+weapon = ExtResource("8_b2yaj")
+uses = 9999
+cost = 1500

@@ -1,7 +1,10 @@
-[gd_scene format=3 uid="uid://brfankd6hskx1"]
+[gd_scene format=3 uid="uid://vflw4vfnr5gy"]
 
 [ext_resource type="Script" uid="uid://262xmuwmtvqv" path="res://scripts/game_scripts/player/player.gd" id="1_3v2ag"]
 [ext_resource type="Script" uid="uid://go4nek4781an" path="res://scripts/game_scripts/player/ray.gd" id="2_f1ej7"]
+[ext_resource type="Script" uid="uid://lcvg17qkof2j" path="res://scripts/game_scripts/gun_scripts/gun_resources/weapon_data.gd" id="4_oprun"]
+[ext_resource type="Resource" uid="uid://bxe1i0y5gyuag" path="res://assets/weapon_assets/gun_resources/blick.tres" id="5_a8ls1"]
+[ext_resource type="Resource" uid="uid://bjurgknx2ycf4" path="res://assets/weapon_assets/gun_resources/choppa.tres" id="6_fulsm"]
 [ext_resource type="Script" uid="uid://bsohja5ruflm8" path="res://scripts/game_scripts/gun_scripts/gun.gd" id="6_qfm1y"]
 [ext_resource type="PackedScene" uid="uid://bbpu8iv14t1oa" path="res://extras/blick_copy.tscn" id="7_fulsm"]
 [ext_resource type="Script" uid="uid://bhreaj1xputgv" path="res://scripts/game_scripts/health.gd" id="8_4r5pv"]
@@ -69,6 +72,7 @@ current = true
 [node name="Gun" type="Node3D" parent="neck" unique_id=829363264]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6412536, -0.38358498, -0.47133014)
 script = ExtResource("6_qfm1y")
+starting_weapons = Array[ExtResource("4_oprun")]([ExtResource("5_a8ls1"), ExtResource("6_fulsm")])
 
 [node name="ModelSlot" type="Node3D" parent="neck/Gun" unique_id=1318509972]
 

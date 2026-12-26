@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bybrxsoag1nl1"]
+
+[ext_resource type="PackedScene" uid="uid://6fj4tjdfx0yl" path="res://scenes/button_3d.tscn" id="1_dknfp"]
+[ext_resource type="Script" uid="uid://duhvvb4onfetr" path="res://Scripts/interative_thangs/weapon_vendor.gd" id="2_dknfp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10v3s"]
+size = Vector3(1.51, 2.4, 1.82)
+
+[sub_resource type="BoxMesh" id="BoxMesh_74n7r"]
+size = Vector3(1, 2.357727, 1)
+
+[node name="Button3D" unique_id=734791871 instance=ExtResource("1_dknfp")]
+script = ExtResource("2_dknfp")
+weapon = null
+uses = 0
+is_toggled = false
+
+[node name="CollisionShape3D" parent="." index="0" unique_id=181266978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0498781, 0)
+shape = SubResource("BoxShape3D_10v3s")
+
+[node name="MeshInstance3D" parent="." index="1" unique_id=279924735]
+transform = Transform3D(1.5160536, 0, 0, 0, 1, 0, 0, 0, 1.7607859, 0, 1.0865698, 0)
+mesh = SubResource("BoxMesh_74n7r")

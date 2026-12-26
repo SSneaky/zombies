@@ -1,14 +1,15 @@
 [gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://deuyjmbmfrh4l"]
 
-[ext_resource type="AudioStream" uid="uid://bhgbu4c2dccy2" path="res://assets/soundfx/freesound_community-empty-gun-shot-6209.mp3" id="1_hmosw"]
-[ext_resource type="PackedScene" uid="uid://3lw3q8fdnisc" path="res://scenes/shotty.tscn" id="1_lmer5"]
-[ext_resource type="Script" uid="uid://lcvg17qkof2j" path="res://scripts/game_scripts/gun_scripts/gun_resources/weapon_data.gd" id="2_npcdx"]
-[ext_resource type="AudioStream" uid="uid://dbsjt0a2ncq4x" path="res://assets/soundfx/shotty_reload.wav" id="3_hmosw"]
-[ext_resource type="AudioStream" uid="uid://rggbl415enge" path="res://assets/soundfx/shotty_fire.wav" id="5_vgead"]
+[ext_resource type="AudioStream" uid="uid://bhgbu4c2dccy2" path="res://assets/soundfx/freesound_community-empty-gun-shot-6209.mp3" id="1_rf512"]
+[ext_resource type="PackedScene" uid="uid://3lw3q8fdnisc" path="res://scenes/shotty.tscn" id="2_3dm0r"]
+[ext_resource type="AudioStream" uid="uid://dbsjt0a2ncq4x" path="res://assets/soundfx/shotty_reload.wav" id="3_3fdef"]
+[ext_resource type="Script" uid="uid://lcvg17qkof2j" path="res://scripts/game_scripts/gun_scripts/gun_resources/weapon_data.gd" id="4_51wqi"]
+[ext_resource type="AudioStream" uid="uid://rggbl415enge" path="res://assets/soundfx/shotty_fire.wav" id="5_2nlcx"]
 
 [resource]
-script = ExtResource("2_npcdx")
+script = ExtResource("4_51wqi")
 weapon_name = "Shotty"
+price = 1500
 damage = 20
 fire_cooldown = 0.5
 pellets = 50
@@ -18,8 +19,8 @@ mag_size = 8
 max_reserve = 48
 ammo_type = "slugs"
 recoil_kick = 0.5
-model_scene = ExtResource("1_lmer5")
-shot_sound = ExtResource("5_vgead")
-reload_sound = ExtResource("3_hmosw")
-empty_sound = ExtResource("1_hmosw")
+model_scene = ExtResource("2_3dm0r")
+shot_sound = ExtResource("5_2nlcx")
+reload_sound = ExtResource("3_3fdef")
+empty_sound = ExtResource("1_rf512")
 metadata/_custom_type_script = "uid://lcvg17qkof2j"

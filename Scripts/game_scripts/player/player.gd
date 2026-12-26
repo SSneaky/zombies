@@ -99,7 +99,7 @@ func _input(event: InputEvent) -> void:
 	for i in gun.loadout.size():
 		var action := "weapon_%d" % (i+1)
 		if InputMap.has_action(action) and event.is_action_pressed(action):
-			gun._equip(i)
+			gun.equip(i)
 	if event.is_action_pressed("toggle_view"):
 		_toggle_view()
 
